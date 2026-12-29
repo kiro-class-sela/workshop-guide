@@ -81,7 +81,8 @@ Stay in the same session.
    How are bookings saved?
    ```
 
-5. Look at the answer. It has details that are only in that file.
+5. Open the tool calls of the answer and check: did the agent answer from the file you attached, or did it also read other files? Both are fine. The file you attach sets where it starts, not where it stops.
+6. Compare with the tool calls and the credits of step 1.
 
 ## Step 5. Plan
 

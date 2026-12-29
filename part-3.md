@@ -28,13 +28,11 @@ Then open `docs/waitlist-business-requirements.md` and read it. It is short.
 
 ## Step 1. Start a Spec
 
-### What you need
+### The goal
 
 Build the waitlist that the document describes, as a Spec. QA needs a test plan for it, so ask for one from the start: the feature includes a manual test plan, with a test case for every acceptance criterion.
 
-If you forget, you can ask for it in the chat at any stage, from the first request until you run the tasks.
-
-### Hint
+### What to do
 
 1. Start a new session (the **+** at the top of the chat panel).
 2. In the agent menu at the bottom of the chat box, choose **Spec**.
@@ -85,7 +83,6 @@ Analyze requirements checks the requirements document. It does not compare it wi
 - Which of the decisions did you make, and which did Kiro make?
 - What is new in the design that the requirements did not ask for?
 - Does the design use what already exists in the project, or does it add something from outside?
-- Is the document consistent with itself?
 - Where is the test plan you asked for?
 
 ## Step 4. The tasks

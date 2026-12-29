@@ -56,13 +56,13 @@ Set the model back to **Auto** before the next step.
 
 ## Step 3. Context that loads only when it is needed
 
-### Requirements
+### The situation
 
-The steering file `booking-rules.md` is loaded into every session, also when the question has nothing to do with the booking rules. Change it so that it is loaded only when Kiro works on the code files of `RoomBook.Core`.
+The steering file `booking-rules.md` is loaded into every session, also when the question has nothing to do with the booking rules.
 
-### Hint
+### What to do
 
-Ask Kiro in the chat, in your own words.
+Ask Kiro in the chat, in your own words, to change the file so that it is loaded only when Kiro works on the code files of `RoomBook.Core`.
 
 ### Check
 

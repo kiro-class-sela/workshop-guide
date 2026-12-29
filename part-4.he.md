@@ -58,13 +58,13 @@ Explain how a weekly series is booked, from the HTTP request to the JSON file. L
 
 ## צעד 3. Context שנטען רק כשצריך
 
-### הדרישות
+### המצב
 
-קובץ ה-steering `booking-rules.md` נטען בכל session, גם כשהשאלה לא קשורה לחוקי ההזמנה. שנו אותו כך שייטען רק כש-Kiro עובד על קובצי הקוד של `RoomBook.Core`.
+קובץ ה-steering `booking-rules.md` נטען בכל session, גם כשהשאלה לא קשורה לחוקי ההזמנה.
 
-### רמז
+### מה עושים
 
-מבקשים מ-Kiro בצ'אט, במילים שלכם.
+מבקשים מ-Kiro בצ'אט, במילים שלכם, לשנות את הקובץ כך שייטען רק כש-Kiro עובד על קובצי הקוד של `RoomBook.Core`.
 
 ### מה לבדוק
 

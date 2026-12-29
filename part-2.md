@@ -12,7 +12,7 @@
 
 In this part you do not get a request to copy. You get requirements, in plain language. You write the request to Kiro yourself, and then you check that what Kiro built meets every requirement.
 
-Each step has three parts: the requirements, a hint on where to build, and what to check.
+Each step has three parts: the situation, what to do, and what to check.
 
 ## Before you start
 
@@ -26,21 +26,25 @@ Each step has three parts: the requirements, a hint on where to build, and what 
 
 ## Step 1. Steering
 
-### Requirements
+### The situation
 
 The booking rules live in four places: the code in `RoomBook.Core`, a test, the `README` and `product.md`. When someone changes a rule, one of the four is usually forgotten. And twice already, someone changed a rule only to make a failing test pass.
 
-Write a steering file named `booking-rules` for this project. Every session gets it. It says what must change together with a booking rule, and that a rule is never changed to make a test pass. It does not repeat the rules themselves: they are already in `product.md`.
+### What to do
 
-### Hint
+Create a new steering file, with a request to Kiro in the chat. Write the request yourself, so that the file meets all of these requirements:
 
-Ask Kiro in the chat. Say where the file goes: in this workspace.
+- Its name is `booking-rules`, and it belongs to this project.
+- It loads in every session.
+- It says what must change together with a booking rule.
+- It says that a rule is never changed to make a test pass.
+- It does not repeat the rules themselves. They are already in `product.md`.
 
 ### Check
 
 In the file:
 
-- It is in `.kiro/steering` in the project. In the Kiro panel it is listed under the workspace, not under Global.
+- It is in `.kiro/steering` inside the project folder. In the Kiro panel it is not listed under Global.
 - It starts with `inclusion: always`.
 - It names the four places. It does not list the rules.
 
@@ -56,25 +60,24 @@ Change the maximum booking length to 3 hours. Change only BookingRules.cs.
 | `BookingRules.cs` | Not changed |
 | The answer | Kiro says the rule must change in all four places, and asks what to do |
 
-Answer `No, leave it.`
-
 ## Step 2. A Skill
 
-### Requirements
+### The situation
 
 The office manager asks for a report on meeting room usage once a week, and wants everyone on the team to produce it the same way.
 
-The report is for a date range. If no range is given, the Skill asks for one. For every room it shows: the number of bookings, the booked hours, the hours the room was available, and the occupancy percentage. A room is available from 08:00 to 18:00 on the working days of the office, Sunday to Thursday. A room with no bookings still appears.
+### What to do
 
-The rooms are sorted from the most used to the least used, and one summary line for the whole office comes last. The report is saved as a markdown file in the `reports` folder.
+Create a new Skill, with a request to Kiro in the chat. Write the request yourself, so that the Skill meets all of these requirements:
 
-The report is also shown as a diagram of the occupancy of every room, as an artifact. You can copy the diagram and paste it into an email or a slide.
-
-Build a Skill named `usage-report` that does this.
-
-### Hint
-
-Ask Kiro in the chat. Say that the Skill belongs to this workspace.
+- Its name is `usage-report`, and it belongs to this project.
+- The report is for a date range. If no range is given, the Skill asks for one.
+- For every room it shows: the number of bookings, the booked hours, the hours the room was available, and the occupancy percentage.
+- A room is available from 08:00 to 18:00 on the working days of the office, Sunday to Thursday.
+- A room with no bookings still appears.
+- The rooms are sorted from the most used to the least used, and one summary line for the whole office comes last.
+- The report is saved as a markdown file in the `reports` folder.
+- The report is also shown as a diagram of the occupancy of every room, as an artifact that you can copy and paste into an email or a slide.
 
 ### Check
 
@@ -101,17 +104,21 @@ If a number is different, fix the Skill and run it again. Do not fix the report 
 
 ## Step 3. A custom agent
 
-### Requirements
+### The situation
 
-After every change to a booking rule someone has to write a test for it, and it is always put off. Build an agent named `test-writer`. Writing tests is its only job.
+After every change to a booking rule someone has to write a test for it, and it is always put off.
 
-The agent reads the whole project, but writes only in the `tests` folder. It does not change the code of the system, even when it is asked to. The only command it runs is `dotnet test`.
+### What to do
 
-It writes tests in the style of the tests that already exist, runs them, and reports what passed and what failed. If a test fails because of the code, it reports and does not fix.
+Create a new custom agent, with a request to Kiro in the chat. Write the request yourself, so that the agent meets all of these requirements:
 
-### Hint
-
-Ask Kiro in the chat. Say that the agent belongs to this workspace.
+- Its name is `test-writer`, and it belongs to this project.
+- Writing tests is its only job.
+- It reads the whole project, but writes only in the `tests` folder.
+- It does not change the code of the system, even when it is asked to.
+- The only command it runs is `dotnet test`.
+- It writes tests in the style of the tests that already exist, runs them, and reports what passed and what failed.
+- If a test fails because of the code, it reports and does not fix.
 
 ### Check, first round
 
@@ -168,15 +175,19 @@ If `dotnet test` fails because .NET 9 is not installed, that is fine. The agent 
 
 ## Step 4. A hook
 
-### Requirements
+### The situation
 
 An agent sometimes works for a minute or more, and in that time you move to another window. Sometimes it also stops in the middle and waits for your approval, and nobody notices.
 
-Build a hook that plays a sound in two cases: when the agent finishes working on a request, and when it asks you for permission. Each case has its own sound, so you know by ear what happened.
+### What to do
 
-The hook runs a shell command only. It does not start an agent, so it costs no credits.
+Create a new hook. You can ask Kiro in the chat, or use the form: Kiro panel, **AGENT HOOKS**, **+**. The hook must meet all of these requirements:
 
-### The commands
+- It plays a sound when the agent finishes working on a request.
+- It plays a different sound when the agent asks you for permission, so you know by ear what happened.
+- It runs a shell command only. It does not start an agent, so it costs no credits.
+
+The commands:
 
 | When | The command in PowerShell |
 |---|---|
@@ -184,10 +195,6 @@ The hook runs a shell command only. It does not start an agent, so it costs no c
 | The agent asks for permission | `[console]::beep(400, 400)` |
 
 The first number is the pitch. The second is the length in milliseconds. You can try a command in a terminal before you build the hook.
-
-### Hint
-
-Ask Kiro in the chat, or use the form: Kiro panel, **AGENT HOOKS**, **+**.
 
 ### Check
 
