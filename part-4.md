@@ -2,6 +2,14 @@
 
 [עברית](part-4.he.md)
 
+## What this workshop is for
+
+- Three things decide what a request costs: the model, what the agent carries in its context, and how much it does.
+- A lighter model can give the same answer for fewer credits. You check when that is true.
+- Knowledge that loads only when it is needed is paid for only when it is used.
+
+## What you do
+
 You ask the same question three times. Each time you change one thing, and you measure.
 
 ## Before you start

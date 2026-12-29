@@ -2,6 +2,14 @@
 
 [עברית](part-2.he.md)
 
+## What this workshop is for
+
+- Each capability answers a different need: what the agent should always know, how one kind of job is done, who does a recurring task, and what must always happen.
+- An instruction is a request. A permission or a hook is enforced. You see the difference when the agent crosses a boundary that was written only in words.
+- What Kiro builds from your words is not always what you meant. Going from an idea to something that works takes checking.
+
+## What you do
+
 In this part you do not get a request to copy. You get requirements, in plain language. You write the request to Kiro yourself, and then you check that what Kiro built meets every requirement.
 
 Each step has three parts: the requirements, a hint on where to build, and what to check.

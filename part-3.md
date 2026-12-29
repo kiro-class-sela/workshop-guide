@@ -2,6 +2,14 @@
 
 [עברית](part-3.he.md)
 
+## What this workshop is for
+
+- A Spec shows you what the agent understood, before it builds anything.
+- On the way from a business document to requirements, a design and tasks, Kiro makes decisions and assumptions that nobody asked for. The goal is to notice them.
+- The earlier you catch a wrong assumption, the less it costs to fix.
+
+## What you do
+
 A systems analyst wrote ten requirements for a waitlist for meeting rooms. You turn that document into a Kiro Spec: requirements, a design and a task list. At every stage you stop and look at what Kiro decided on its own.
 
 You do not write anything down in this part. You only look.

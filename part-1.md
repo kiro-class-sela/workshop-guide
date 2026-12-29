@@ -2,6 +2,14 @@
 
 [עברית](part-1.he.md)
 
+## What this workshop is for
+
+- An agent chooses its own steps. Watch how many tools it uses to answer one question.
+- What is in the context changes how the agent works. The same question costs less when the answer is already loaded.
+- You stay in control. You choose what the agent sees, you approve its changes, and you can go back.
+
+## What you do
+
 You ask Kiro the same question twice: once on a project it does not know, and once after it has steering files. Then you point it at a file, plan a change, make a change with approval, and undo it.
 
 You do not run the project. If Kiro tries to build it and the build fails, that is fine. Carry on.
